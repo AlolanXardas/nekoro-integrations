@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cobblemon"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "cobblemon:black_apricorn"
+    },
+    {
+      "item": "cobblemon:yellow_apricorn"
+    },
+    {
+      "tag": "cobblemon:tier_3_poke_ball_materials"
+    },
+    {
+      "item": "cobblemon:yellow_apricorn"
+    },
+    {
+      "item": "cobblemon:black_apricorn"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "cobblemon:ultra_ball"
+    }
+  ],
+  "heat_requirement": "heated"
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cobblemon"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "cobblemon:black_apricorn"
+    },
+    {
+      "item": "cobblemon:black_tumblestone"
+    },
+    {
+      "tag": "cobblemon:tier_1_poke_ball_materials"
+    },
+    {
+      "item": "cobblemon:black_tumblestone"
+    },
+    {
+      "item": "cobblemon:black_apricorn"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "cobblemon:ancient_heavy_ball"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cobblemon"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "cobblemon:yellow_apricorn"
+    },
+    {
+      "item": "cobblemon:green_apricorn"
+    },
+    {
+      "tag": "cobblemon:tier_1_poke_ball_materials"
+    },
+    {
+      "item": "cobblemon:green_apricorn"
+    },
+    {
+      "item": "cobblemon:white_apricorn"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "cobblemon:safari_ball"
+    }
+  ]
+}

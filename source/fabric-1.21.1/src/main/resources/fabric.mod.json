@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nekorointegrations",
+  "version": "${version}",
+  "name": "Nekoro Integrations",
+  "description": "Makes food and farming mods work together: shared tags for grains, flour and dough, Create recipes for them, and a 1:1 crafting recipe that turns a crop of one mod into the same crop of another.",
+  "authors": [
+    "Alolan Xardas"
+  ],
+  "license": "MIT",
+  "icon": "assets/nekorointegrations/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.xardas.nekorointegrations.fabric.NekoroIntegrationsFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+    modId = "nekorointegrations"
+    version = "${version}"
+    displayName = "Nekoro Integrations"
+    logoFile = "assets/nekorointegrations/icon.png"
+    logoBlur = false
+    authors = "Alolan Xardas"
+    description = '''
+Makes food and farming mods work together: shared tags for grains, flour and dough, Create recipes for them, and a 1:1 crafting recipe that turns a crop of one mod into the same crop of another.
+'''
+
+[[mixins]]
+    config = "nekorointegrations.mixins.json"
+
+[[dependencies.nekorointegrations]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.nekorointegrations]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "BOTH"

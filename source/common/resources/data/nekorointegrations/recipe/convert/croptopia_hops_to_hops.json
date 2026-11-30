@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "brewery"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "brewery",
+        "croptopia"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "nekorointegrations_hops",
+  "ingredients": [
+    {
+      "item": "croptopia:hops"
+    }
+  ],
+  "result": {
+    "id": "brewery:hops",
+    "count": 1
+  }
+}

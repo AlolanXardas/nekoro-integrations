@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cobblemon"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "cobblemon:blue_apricorn"
+    },
+    {
+      "item": "cobblemon:sky_tumblestone"
+    },
+    {
+      "tag": "cobblemon:tier_1_poke_ball_materials"
+    },
+    {
+      "item": "cobblemon:sky_tumblestone"
+    },
+    {
+      "item": "cobblemon:white_apricorn"
+    }
+  ],
+  "results": [
+    {
+      "count": 6,
+      "id": "cobblemon:ancient_feather_ball"
+    }
+  ]
+}

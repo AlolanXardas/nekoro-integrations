@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "create",
+        "farmersdelight"
+      ]
+    }
+  ],
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wild_onions"
+    }
+  ],
+  "processing_time": 50,
+  "results": [
+    {
+      "id": "farmersdelight:onion",
+      "count": 1
+    },
+    {
+      "id": "minecraft:magenta_dye",
+      "count": 2
+    },
+    {
+      "id": "minecraft:lime_dye",
+      "count": 1,
+      "chance": 0.1
+    }
+  ]
+}

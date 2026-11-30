@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "croptopia"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farm_and_charm"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "croptopia",
+        "farm_and_charm"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "nekorointegrations_dough",
+  "ingredients": [
+    {
+      "item": "croptopia:dough"
+    }
+  ],
+  "result": {
+    "id": "farm_and_charm:dough",
+    "count": 1
+  }
+}
