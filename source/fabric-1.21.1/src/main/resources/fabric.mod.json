@@ -11,8 +11,14 @@
   "icon": "assets/nekorointegrations/icon.png",
   "environment": "*",
   "entrypoints": {
+    "jei_mod_plugin": [
+      "dev.xardas.nekorointegrations.JeiHiddenItems"
+    ],
     "main": [
       "dev.xardas.nekorointegrations.fabric.NekoroIntegrationsFabric"
+    ],
+    "jade": [
+      "dev.xardas.nekorointegrations.fabric.NekoroJadePluginFabric"
     ]
   },
   "depends": {

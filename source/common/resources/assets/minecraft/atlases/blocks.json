@@ -1,0 +1,5 @@
+{
+  "sources": [
+    { "type": "single", "resource": "create:block/palettes/rose_quartz_top", "sprite": "create:block/rose_quartz_block" }
+  ]
+}

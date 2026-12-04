@@ -3,9 +3,8 @@
   "minVersion": "0.8",
   "package": "dev.xardas.nekorointegrations.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [
-    "PokemonFoodMixin"
-  ],
+  "plugin": "dev.xardas.nekorointegrations.mixin.IntegrationsMixinPlugin",
+  "mixins": [],
   "injectors": {
     "defaultRequire": 0
   }

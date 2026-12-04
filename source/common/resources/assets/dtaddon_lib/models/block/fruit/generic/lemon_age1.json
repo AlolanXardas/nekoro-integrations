@@ -1,0 +1,7 @@
+{
+  "parent": "dynamictrees:block/fruit/apple_age1",
+  "textures": {
+    "particle": "#fruit",
+    "apple": "#fruit"
+  }
+}

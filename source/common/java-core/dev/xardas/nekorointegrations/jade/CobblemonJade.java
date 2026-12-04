@@ -38,20 +38,20 @@ import snownee.jade.api.config.IPluginConfig;
  * Worked out on the server, which knows the battle, the player's Pokedex and every ball's conditions; it follows
  * Cobblemon's own capture calculation (CobblemonCaptureCalculator) without its random rolls.
  */
-final class CobblemonJade implements IEntityComponentProvider, IServerDataProvider<EntityAccessor> {
+public final class CobblemonJade implements IEntityComponentProvider, IServerDataProvider<EntityAccessor> {
     private static final CobblemonJade CATCH_CHANCE = new CobblemonJade();
-    private static final ResourceLocation UID = NekoroJadePlugin.id("catch_chance");
+    private static final ResourceLocation UID = ResourceLocation.fromNamespaceAndPath("nekorointegrations", "catch_chance");
     private static final String CHANCE = "nekoro_catch_chance";
     private static final String BALL = "nekoro_catch_ball";
     private static boolean warned;
 
     private CobblemonJade() { }
 
-    static void register(IWailaCommonRegistration registration) {
+    public static void register(IWailaCommonRegistration registration) {
         registration.registerEntityDataProvider(CATCH_CHANCE, PokemonEntity.class);
     }
 
-    static void registerClient(IWailaClientRegistration registration) {
+    public static void registerClient(IWailaClientRegistration registration) {
         registration.registerEntityComponent(CATCH_CHANCE, PokemonEntity.class);
     }
 

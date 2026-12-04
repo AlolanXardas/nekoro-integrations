@@ -26,6 +26,12 @@ dependencies {
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+    // Jade and Cobblemon APIs for the catch chance tooltip (NekoroJadePluginFabric); not shipped, both optional.
+    // Their NeoForge jars use the same Mojang names as this build; the remap to intermediary happens on our side.
+    compileOnly files('../neoforge-1.21.1/libs/Jade-1.21.1-NeoForge-15.10.6.jar',
+            '../neoforge-1.21.1/libs/Cobblemon-neoforge-1.8.4+1.21.1.jar', '../neoforge-1.21.1/libs/kotlin-stdlib-2.2.20.jar')
+    // JEI's API (NeoForge jar, same names as this build); not shipped, JEI is optional, the "jei_mod_plugin" entrypoint
+    compileOnly files('../neoforge-1.21.1/libs/jei-1.21.1-neoforge-19.64.0.455.jar')
 }
 
 processResources {
