@@ -1,5 +1,6 @@
 package dev.xardas.nekorointegrations.mixin;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
@@ -20,7 +21,17 @@ public final class IntegrationsMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public List<String> getMixins() {
-        return loaded("cobblemon") ? List.of("PokemonFoodMixin") : List.of();
+        List<String> mixins = new ArrayList<>();
+        if (loaded("cobblemon")) {
+            mixins.add("PokemonFoodMixin");
+        }
+        // Dynamic Trees - Create does the same; with it installed, its version is used
+        if (loaded("create") && loaded("dynamictrees") && !loaded("cdtc")) {
+            mixins.add("CreateDynamicTreeMixin");
+            mixins.add("CreateSawMixin");
+            mixins.add("CreateSawContraptionMixin");
+        }
+        return mixins;
     }
 
     @Override public void onLoad(String mixinPackage) { }

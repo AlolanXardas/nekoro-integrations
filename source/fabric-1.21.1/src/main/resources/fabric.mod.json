@@ -3,7 +3,7 @@
   "id": "nekorointegrations",
   "version": "${version}",
   "name": "Nekoro Integrations",
-  "description": "Makes food and farming mods work together: shared tags for grains, flour and dough, Create recipes for them, and a 1:1 crafting recipe that turns a crop of one mod into the same crop of another.",
+  "description": "Cobblemon, Create, MineColonies and cooking mods working together: shared crop tags, Create recipes, cooking pot recipes in both pots, Blaze Burners heated by Pokemon, Jade details and fixes for other mods.",
   "authors": [
     "Alolan Xardas"
   ],

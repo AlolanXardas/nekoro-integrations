@@ -29,6 +29,8 @@ dependencies {
     compileOnly files('libs/Jade-1.21.1-NeoForge-15.10.6.jar', 'libs/Cobblemon-neoforge-1.8.4+1.21.1.jar',
             'libs/kotlin-stdlib-2.2.20.jar', 'libs/minecolonies-1.1.1420-1.21.1.jar', 'libs/structurize-1.0.840-1.21.1.jar',
             'libs/blockui-1.0.209-1.21.1.jar', 'libs/domum-ornamentum-1.0.237-snapshot-main.jar')
+    // Create saw on Dynamic Trees (mixin/CreateDynamicTreeMixin and the saw mixins); both optional at runtime
+    compileOnly files('libs/create-1.21.1-6.0.10.jar', 'libs/dynamictrees-neoforge-1.21.1-1.7.2.jar')
 }
 
 processResources {
